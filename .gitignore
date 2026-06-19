@@ -22,6 +22,8 @@ __pycache__/
 *.pt
 *.onnx
 *.pkl
+*.mp4
+*.jpg
 
 # Local datasets or run outputs
 ocr_detection/runs/
