@@ -1,16 +1,23 @@
-PIL
-cv2
-easyocr
-face_recognition
-joblib
-kaggle
-matplotlib
-numpy
-onnxruntime
-pandas
-sklearn
-torch
-torchvision
-ultralytics
-weapon_detection
-yaml
+# Drishti Kavach - Production & Pipeline Dependencies
+# Note: Install with 'pip install -r requirements.txt'
+
+# Core Vision & AI
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+onnxruntime>=1.15.0
+easyocr>=1.7.0
+
+# Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Science & Machine Learning
+numpy>=1.23.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Image & Data Utilities
+Pillow>=9.5.0
+PyYAML>=6.0
+matplotlib>=3.7.0
