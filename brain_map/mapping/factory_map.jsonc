@@ -1,0 +1,908 @@
+// {
+//   "factory_floor": {
+//     "dimensions": {
+//       "width": 1000,
+//       "height": 500,
+//       "unit": "meters"
+//     },
+//     "rooms": [
+//       {
+//         "id": "room_loading_dock",
+//         "name": "Loading Dock",
+//         "coordinates": {
+//           "x_min": 0,
+//           "y_min": 0,
+//           "x_max": 200,
+//           "y_max": 200
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_main_gate",
+//             "wall": "west",
+//             "position": { "x": 0, "y": 100 },
+//             "width": 20,
+//             "type": "upward_rolling_heavy_duty",
+//             "opening_mechanism": "motorized_vertical_roll"
+//           },
+//           {
+//             "door_id": "door_loading_warehouse",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 100 },
+//             "width": 10,
+//             "type": "rolling",
+//             "opening_mechanism": "motorized_side_roll"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_raw_materials",
+//         "name": "Raw Materials Warehouse",
+//         "coordinates": {
+//           "x_min": 200,
+//           "y_min": 0,
+//           "x_max": 500,
+//           "y_max": 250
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_warehouse_machining",
+//             "wall": "east",
+//             "position": { "x": 500, "y": 125 },
+//             "width": 10,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_machining",
+//         "name": "Machining and Assembly Floor",
+//         "coordinates": {
+//           "x_min": 500,
+//           "y_min": 0,
+//           "x_max": 800,
+//           "y_max": 350
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_machining_packaging",
+//             "wall": "east",
+//             "position": { "x": 800, "y": 175 },
+//             "width": 12,
+//             "type": "rolling",
+//             "opening_mechanism": "motorized_side_roll"
+//           },
+//           {
+//             "door_id": "door_machining_maintenance",
+//             "wall": "north",
+//             "position": { "x": 650, "y": 350 },
+//             "width": 8,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_packaging",
+//         "name": "Packaging Area",
+//         "coordinates": {
+//           "x_min": 800,
+//           "y_min": 0,
+//           "x_max": 1000,
+//           "y_max": 250
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_packaging_shipping",
+//             "wall": "east",
+//             "position": { "x": 1000, "y": 125 },
+//             "width": 15,
+//             "type": "rolling",
+//             "opening_mechanism": "motorized_vertical_roll"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_qc_lab",
+//         "name": "Quality Control Lab",
+//         "coordinates": {
+//           "x_min": 800,
+//           "y_min": 250,
+//           "x_max": 1000,
+//           "y_max": 500
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_qc_packaging",
+//             "wall": "west",
+//             "position": { "x": 800, "y": 375 },
+//             "width": 8,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_maintenance",
+//         "name": "Maintenance Workshop",
+//         "coordinates": {
+//           "x_min": 500,
+//           "y_min": 350,
+//           "x_max": 800,
+//           "y_max": 500
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_maintenance_hallway",
+//             "wall": "west",
+//             "position": { "x": 500, "y": 425 },
+//             "width": 10,
+//             "type": "rolling",
+//             "opening_mechanism": "motorized_side_roll"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_offices",
+//         "name": "Offices",
+//         "coordinates": {
+//           "x_min": 200,
+//           "y_min": 350,
+//           "x_max": 500,
+//           "y_max": 500
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_office_breakroom",
+//             "wall": "west",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_server_room",
+//         "name": "Server Room",
+//         "coordinates": {
+//           "x_min": 0,
+//           "y_min": 350,
+//           "x_max": 200,
+//           "y_max": 500
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_server_offices",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_breakroom",
+//         "name": "Employee Breakroom",
+//         "coordinates": {
+//           "x_min": 0,
+//           "y_min": 200,
+//           "x_max": 200,
+//           "y_max": 350
+//         },
+//         "doors": [
+//           {
+//             "door_id": "door_breakroom_loading",
+//             "wall": "south",
+//             "position": { "x": 100, "y": 200 },
+//             "width": 6,
+//             "type": "sliding",
+//             "opening_mechanism": "horizontal_slide"
+//           }
+//         ]
+//       }
+//     ]
+//   }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// {
+//   "factory_floor": {
+//     "dimensions": {
+//       "width": 1000,
+//       "height": 500,
+//       "unit": "meters"
+//     },
+//     "rooms": [
+//       {
+//         "id": "room_loading_dock",
+//         "name": "Loading Dock",
+//         "is_important": true,
+//         "coordinates": { "x_min": 0, "y_min": 0, "x_max": 200, "y_max": 200 },
+//         "doors": [
+//           {
+//             "door_id": "door_main_gate",
+//             "wall": "west",
+//             "position": { "x": 0, "y": 100 },
+//             "width": 20,
+//             "type": "upward_rolling_heavy_duty",
+//             "cameras": [
+//               { "camera_id": "cam_main_gate_left", "position": { "x": -10, "y": 130 } },
+//               { "camera_id": "cam_main_gate_right", "position": { "x": -10, "y": 70 } }
+//             ]
+//           },
+//           {
+//             "door_id": "door_loading_warehouse",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 100 },
+//             "width": 10,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_loading_wh_1", "position": { "x": 190, "y": 130 } },
+//               { "camera_id": "cam_loading_wh_2", "position": { "x": 210, "y": 70 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_raw_materials",
+//         "name": "Raw Materials Warehouse",
+//         "is_important": false,
+//         "coordinates": { "x_min": 200, "y_min": 0, "x_max": 500, "y_max": 250 },
+//         "doors": [
+//           {
+//             "door_id": "door_warehouse_machining",
+//             "wall": "east",
+//             "position": { "x": 500, "y": 125 },
+//             "width": 10,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_raw_machining_1", "position": { "x": 510, "y": 125 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_machining",
+//         "name": "Machining and Assembly Floor",
+//         "is_important": true,
+//         "coordinates": { "x_min": 500, "y_min": 0, "x_max": 800, "y_max": 350 },
+//         "doors": [
+//           {
+//             "door_id": "door_machining_packaging",
+//             "wall": "east",
+//             "position": { "x": 800, "y": 175 },
+//             "width": 12,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_machining_pkg_left", "position": { "x": 790, "y": 205 } },
+//               { "camera_id": "cam_machining_pkg_right", "position": { "x": 810, "y": 145 } }
+//             ]
+//           },
+//           {
+//             "door_id": "door_machining_maintenance",
+//             "wall": "north",
+//             "position": { "x": 650, "y": 350 },
+//             "width": 8,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_machining_maint_left", "position": { "x": 615, "y": 360 } },
+//               { "camera_id": "cam_machining_maint_right", "position": { "x": 685, "y": 360 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_packaging",
+//         "name": "Packaging Area",
+//         "is_important": false,
+//         "coordinates": { "x_min": 800, "y_min": 0, "x_max": 1000, "y_max": 250 },
+//         "doors": [
+//           {
+//             "door_id": "door_packaging_shipping",
+//             "wall": "east",
+//             "position": { "x": 1000, "y": 125 },
+//             "width": 15,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_pkg_shipping_1", "position": { "x": 990, "y": 125 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_qc_lab",
+//         "name": "Quality Control Lab",
+//         "is_important": true,
+//         "coordinates": { "x_min": 800, "y_min": 250, "x_max": 1000, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_qc_packaging",
+//             "wall": "west",
+//             "position": { "x": 800, "y": 375 },
+//             "width": 8,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_qc_left", "position": { "x": 790, "y": 405 } },
+//               { "camera_id": "cam_qc_right", "position": { "x": 790, "y": 345 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_maintenance",
+//         "name": "Maintenance Workshop",
+//         "is_important": false,
+//         "coordinates": { "x_min": 500, "y_min": 350, "x_max": 800, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_maintenance_hallway",
+//             "wall": "west",
+//             "position": { "x": 500, "y": 425 },
+//             "width": 10,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_maint_1", "position": { "x": 490, "y": 425 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_offices",
+//         "name": "Offices",
+//         "is_important": false,
+//         "coordinates": { "x_min": 200, "y_min": 350, "x_max": 500, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_office_breakroom",
+//             "wall": "west",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_office_1", "position": { "x": 190, "y": 425 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_server_room",
+//         "name": "Server Room",
+//         "is_important": true,
+//         "coordinates": { "x_min": 0, "y_min": 350, "x_max": 200, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_server_offices",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_server_left", "position": { "x": 210, "y": 455 } },
+//               { "camera_id": "cam_server_right", "position": { "x": 210, "y": 395 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_breakroom",
+//         "name": "Employee Breakroom",
+//         "is_important": false,
+//         "coordinates": { "x_min": 0, "y_min": 200, "x_max": 200, "y_max": 350 },
+//         "doors": [
+//           {
+//             "door_id": "door_breakroom_loading",
+//             "wall": "south",
+//             "position": { "x": 100, "y": 200 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_breakroom_1", "position": { "x": 100, "y": 190 } }
+//             ]
+//           }
+//         ]
+//       }
+//     ]
+//   }
+// }
+
+
+
+
+
+
+
+
+
+// with full camera positions and door types, including important rooms marked for security purposes without people
+
+
+
+
+
+
+
+
+
+
+// {
+//   "factory_floor": {
+//     "dimensions": {
+//       "width": 1000,
+//       "height": 500,
+//       "unit": "meters"
+//     },
+//     "rooms": [
+//       {
+//         "id": "room_loading_dock",
+//         "name": "Loading Dock",
+//         "is_important": true,
+//         "coordinates": { "x_min": 0, "y_min": 0, "x_max": 200, "y_max": 200 },
+//         "doors": [
+//           {
+//             "door_id": "door_main_gate",
+//             "wall": "west",
+//             "position": { "x": 0, "y": 100 },
+//             "width": 20,
+//             "type": "upward_rolling_heavy_duty",
+//             "cameras": [
+//               { "camera_id": "cam_main_gate_left", "position": { "x": -20, "y": 130 } },
+//               { "camera_id": "cam_main_gate_right", "position": { "x": -20, "y": 70 } }
+//             ]
+//           },
+//           {
+//             "door_id": "door_loading_warehouse",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 100 },
+//             "width": 10,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_loading_wh_1", "position": { "x": 180, "y": 130 } },
+//               { "camera_id": "cam_loading_wh_2", "position": { "x": 220, "y": 70 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_raw_materials",
+//         "name": "Raw Materials Warehouse",
+//         "is_important": false,
+//         "coordinates": { "x_min": 200, "y_min": 0, "x_max": 500, "y_max": 250 },
+//         "doors": [
+//           {
+//             "door_id": "door_warehouse_machining",
+//             "wall": "east",
+//             "position": { "x": 500, "y": 125 },
+//             "width": 10,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_raw_machining_1", "position": { "x": 525, "y": 125 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_machining",
+//         "name": "Machining and Assembly Floor",
+//         "is_important": true,
+//         "coordinates": { "x_min": 500, "y_min": 0, "x_max": 800, "y_max": 350 },
+//         "doors": [
+//           {
+//             "door_id": "door_machining_packaging",
+//             "wall": "east",
+//             "position": { "x": 800, "y": 175 },
+//             "width": 12,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_machining_pkg_left", "position": { "x": 780, "y": 210 } },
+//               { "camera_id": "cam_machining_pkg_right", "position": { "x": 820, "y": 140 } }
+//             ]
+//           },
+//           {
+//             "door_id": "door_machining_maintenance",
+//             "wall": "north",
+//             "position": { "x": 650, "y": 350 },
+//             "width": 8,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_machining_maint_left", "position": { "x": 615, "y": 375 } },
+//               { "camera_id": "cam_machining_maint_right", "position": { "x": 685, "y": 375 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_packaging",
+//         "name": "Packaging Area",
+//         "is_important": false,
+//         "coordinates": { "x_min": 800, "y_min": 0, "x_max": 1000, "y_max": 250 },
+//         "doors": [
+//           {
+//             "door_id": "door_packaging_shipping",
+//             "wall": "east",
+//             "position": { "x": 1000, "y": 125 },
+//             "width": 15,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_pkg_shipping_1", "position": { "x": 975, "y": 125 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_qc_lab",
+//         "name": "Quality Control Lab",
+//         "is_important": true,
+//         "coordinates": { "x_min": 800, "y_min": 250, "x_max": 1000, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_qc_packaging",
+//             "wall": "west",
+//             "position": { "x": 800, "y": 375 },
+//             "width": 8,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_qc_left", "position": { "x": 775, "y": 410 } },
+//               { "camera_id": "cam_qc_right", "position": { "x": 775, "y": 340 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_maintenance",
+//         "name": "Maintenance Workshop",
+//         "is_important": false,
+//         "coordinates": { "x_min": 500, "y_min": 350, "x_max": 800, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_maintenance_hallway",
+//             "wall": "west",
+//             "position": { "x": 500, "y": 425 },
+//             "width": 10,
+//             "type": "rolling",
+//             "cameras": [
+//               { "camera_id": "cam_maint_1", "position": { "x": 475, "y": 425 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_offices",
+//         "name": "Offices",
+//         "is_important": false,
+//         "coordinates": { "x_min": 200, "y_min": 350, "x_max": 500, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_office_breakroom",
+//             "wall": "west",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_office_1", "position": { "x": 175, "y": 425 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_server_room",
+//         "name": "Server Room",
+//         "is_important": true,
+//         "coordinates": { "x_min": 0, "y_min": 350, "x_max": 200, "y_max": 500 },
+//         "doors": [
+//           {
+//             "door_id": "door_server_offices",
+//             "wall": "east",
+//             "position": { "x": 200, "y": 425 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_server_left", "position": { "x": 225, "y": 460 } },
+//               { "camera_id": "cam_server_right", "position": { "x": 225, "y": 390 } }
+//             ]
+//           }
+//         ]
+//       },
+//       {
+//         "id": "room_breakroom",
+//         "name": "Employee Breakroom",
+//         "is_important": false,
+//         "coordinates": { "x_min": 0, "y_min": 200, "x_max": 200, "y_max": 350 },
+//         "doors": [
+//           {
+//             "door_id": "door_breakroom_loading",
+//             "wall": "south",
+//             "position": { "x": 100, "y": 200 },
+//             "width": 6,
+//             "type": "sliding",
+//             "cameras": [
+//               { "camera_id": "cam_breakroom_1", "position": { "x": 100, "y": 175 } }
+//             ]
+//           }
+//         ]
+//       }
+//     ]
+//   }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  "factory_floor": {
+    "dimensions": {
+      "width": 1000,
+      "height": 500,
+      "unit": "meters"
+    },
+    // Personnel Roles & Priority Levels
+    "personnel_roles": [
+      {
+        "role_id": "role_visitor",
+        "title": "Visitor / Contractor",
+        "priority_level": 1,
+        "allowed_rooms": ["room_loading_dock", "room_breakroom"]
+      },
+      {
+        "role_id": "role_operator",
+        "title": "Assembly / Packaging Operator",
+        "priority_level": 2,
+        "allowed_rooms": ["room_loading_dock", "room_raw_materials", "room_machining", "room_packaging", "room_breakroom"]
+      },
+      {
+        "role_id": "role_technician",
+        "title": "Maintenance Technician",
+        "priority_level": 3,
+        "allowed_rooms": ["room_loading_dock", "room_raw_materials", "room_machining", "room_packaging", "room_maintenance", "room_breakroom"]
+      },
+      {
+        "role_id": "role_qc_inspector",
+        "title": "Quality Control Inspector",
+        "priority_level": 3,
+        "allowed_rooms": ["room_loading_dock", "room_machining", "room_packaging", "room_qc_lab", "room_breakroom"]
+      },
+      {
+        "role_id": "role_manager",
+        "title": "Plant Manager / Supervisor",
+        "priority_level": 4,
+        "allowed_rooms": ["room_loading_dock", "room_raw_materials", "room_machining", "room_packaging", "room_qc_lab", "room_maintenance", "room_offices", "room_breakroom"]
+      },
+      {
+        "role_id": "role_admin",
+        "title": "Security & IT Administrator",
+        "priority_level": 5,
+        "allowed_rooms": [
+          "room_loading_dock", "room_raw_materials", "room_machining", 
+          "room_packaging", "room_qc_lab", "room_maintenance", 
+          "room_offices", "room_server_room", "room_breakroom"
+        ]
+      }
+    ],
+    "rooms": [
+      {
+        "id": "room_loading_dock",
+        "name": "Loading Dock",
+        "is_important": true,
+        "minimum_clearance_level": 1,
+        "coordinates": { "x_min": 0, "y_min": 0, "x_max": 200, "y_max": 200 },
+        "doors": [
+          {
+            "door_id": "door_main_gate",
+            "wall": "west",
+            "position": { "x": 0, "y": 100 },
+            "width": 20,
+            "type": "upward_rolling_heavy_duty",
+            "cameras": [
+              { "camera_id": "cam_main_gate_left", "position": { "x": -20, "y": 130 } },
+              { "camera_id": "cam_main_gate_right", "position": { "x": -20, "y": 70 } }
+            ]
+          },
+          {
+            "door_id": "door_loading_warehouse",
+            "wall": "east",
+            "position": { "x": 200, "y": 100 },
+            "width": 10,
+            "type": "rolling",
+            "cameras": [
+              { "camera_id": "cam_loading_wh_1", "position": { "x": 180, "y": 130 } },
+              { "camera_id": "cam_loading_wh_2", "position": { "x": 220, "y": 70 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_raw_materials",
+        "name": "Raw Materials Warehouse",
+        "is_important": false,
+        "minimum_clearance_level": 2,
+        "coordinates": { "x_min": 200, "y_min": 0, "x_max": 500, "y_max": 250 },
+        "doors": [
+          {
+            "door_id": "door_warehouse_machining",
+            "wall": "east",
+            "position": { "x": 500, "y": 125 },
+            "width": 10,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_raw_machining_1", "position": { "x": 525, "y": 125 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_machining",
+        "name": "Machining and Assembly Floor",
+        "is_important": true,
+        "minimum_clearance_level": 2,
+        "coordinates": { "x_min": 500, "y_min": 0, "x_max": 800, "y_max": 350 },
+        "doors": [
+          {
+            "door_id": "door_machining_packaging",
+            "wall": "east",
+            "position": { "x": 800, "y": 175 },
+            "width": 12,
+            "type": "rolling",
+            "cameras": [
+              { "camera_id": "cam_machining_pkg_left", "position": { "x": 780, "y": 210 } },
+              { "camera_id": "cam_machining_pkg_right", "position": { "x": 820, "y": 140 } }
+            ]
+          },
+          {
+            "door_id": "door_machining_maintenance",
+            "wall": "north",
+            "position": { "x": 650, "y": 350 },
+            "width": 8,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_machining_maint_left", "position": { "x": 615, "y": 375 } },
+              { "camera_id": "cam_machining_maint_right", "position": { "x": 685, "y": 375 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_packaging",
+        "name": "Packaging Area",
+        "is_important": false,
+        "minimum_clearance_level": 2,
+        "coordinates": { "x_min": 800, "y_min": 0, "x_max": 1000, "y_max": 250 },
+        "doors": [
+          {
+            "door_id": "door_packaging_shipping",
+            "wall": "east",
+            "position": { "x": 1000, "y": 125 },
+            "width": 15,
+            "type": "rolling",
+            "cameras": [
+              { "camera_id": "cam_pkg_shipping_1", "position": { "x": 975, "y": 125 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_qc_lab",
+        "name": "Quality Control Lab",
+        "is_important": true,
+        "minimum_clearance_level": 3,
+        "coordinates": { "x_min": 800, "y_min": 250, "x_max": 1000, "y_max": 500 },
+        "doors": [
+          {
+            "door_id": "door_qc_packaging",
+            "wall": "west",
+            "position": { "x": 800, "y": 375 },
+            "width": 8,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_qc_left", "position": { "x": 775, "y": 410 } },
+              { "camera_id": "cam_qc_right", "position": { "x": 775, "y": 340 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_maintenance",
+        "name": "Maintenance Workshop",
+        "is_important": false,
+        "minimum_clearance_level": 3,
+        "coordinates": { "x_min": 500, "y_min": 350, "x_max": 800, "y_max": 500 },
+        "doors": [
+          {
+            "door_id": "door_maintenance_hallway",
+            "wall": "west",
+            "position": { "x": 500, "y": 425 },
+            "width": 10,
+            "type": "rolling",
+            "cameras": [
+              { "camera_id": "cam_maint_1", "position": { "x": 475, "y": 425 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_offices",
+        "name": "Offices",
+        "is_important": false,
+        "minimum_clearance_level": 4,
+        "coordinates": { "x_min": 200, "y_min": 350, "x_max": 500, "y_max": 500 },
+        "doors": [
+          {
+            "door_id": "door_office_breakroom",
+            "wall": "west",
+            "position": { "x": 200, "y": 425 },
+            "width": 6,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_office_1", "position": { "x": 175, "y": 425 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_server_room",
+        "name": "Server Room",
+        "is_important": true,
+        "minimum_clearance_level": 5,
+        "coordinates": { "x_min": 0, "y_min": 350, "x_max": 200, "y_max": 500 },
+        "doors": [
+          {
+            "door_id": "door_server_offices",
+            "wall": "east",
+            "position": { "x": 200, "y": 425 },
+            "width": 6,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_server_left", "position": { "x": 225, "y": 460 } },
+              { "camera_id": "cam_server_right", "position": { "x": 225, "y": 390 } }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "room_breakroom",
+        "name": "Employee Breakroom",
+        "is_important": false,
+        "minimum_clearance_level": 1,
+        "coordinates": { "x_min": 0, "y_min": 200, "x_max": 200, "y_max": 350 },
+        "doors": [
+          {
+            "door_id": "door_breakroom_loading",
+            "wall": "south",
+            "position": { "x": 100, "y": 200 },
+            "width": 6,
+            "type": "sliding",
+            "cameras": [
+              { "camera_id": "cam_breakroom_1", "position": { "x": 100, "y": 175 } }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

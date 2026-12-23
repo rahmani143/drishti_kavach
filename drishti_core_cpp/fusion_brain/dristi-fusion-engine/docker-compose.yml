@@ -1,0 +1,24 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: dristi-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    restart: always
+
+  fusion-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dristi-fusion-engine
+    depends_on:
+      - mosquitto
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_PORT: 1883
+      PYTHONUNBUFFERED: "1"
+    ports:
+      - "8000:8000"
+    restart: always

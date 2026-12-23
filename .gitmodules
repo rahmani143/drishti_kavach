@@ -1,0 +1,9 @@
+[submodule "brain_map/FaceSense"]
+	path = brain_map/FaceSense
+	url = https://github.com/Sanchariii/FaceSense.git
+[submodule "brain_map/supervision"]
+	path = brain_map/supervision
+	url = https://github.com/roboflow/supervision.git
+[submodule "test_numberplate/Automatic-Number-Plate-Recognition--ANPR-"]
+	path = test_numberplate/Automatic-Number-Plate-Recognition--ANPR-
+	url = https://github.com/codewithaarohi/Automatic-Number-Plate-Recognition--ANPR-.git

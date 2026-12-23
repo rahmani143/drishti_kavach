@@ -1,0 +1,31 @@
+[project]
+name = "dristi-fusion-engine"
+version = "1.0.0"
+description = "DRISTI Fusion Engine and predictive pipeline"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "fastapi==0.116.1",
+  "uvicorn[standard]==0.35.0",
+  "pydantic==2.11.7",
+  "pydantic-settings==2.10.1",
+  "h3==4.3.1",
+  "numpy==2.3.2",
+  "pandas==2.3.1",
+  "xgboost==3.0.4",
+  "scikit-learn==1.7.1",
+  "joblib==1.5.1",
+  "paho-mqtt==2.1.0",
+  "python-dotenv==1.1.1",
+  "httpx==0.28.1",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==8.4.1",
+  "pytest-asyncio==1.1.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

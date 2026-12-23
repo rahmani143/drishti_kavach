@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "WARD_A1",
+        "census_risk_score": 0.78,
+        "ncrb_multiplier": 1.22
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "WARD_B2",
+        "census_risk_score": 0.55,
+        "ncrb_multiplier": 0.94
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ward_code": "WARD_C3",
+        "census_risk_score": 0.34,
+        "ncrb_multiplier": 0.62
+      },
+      "geometry": null
+    }
+  ]
+}

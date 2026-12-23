@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "docx": "^9.7.1"
+  },
+  "name": "drishti_docs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build_blueprint.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}

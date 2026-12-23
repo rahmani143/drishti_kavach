@@ -1,34 +1,56 @@
-archive/
-archive.zip
-runs/
-__pycache__/
-drishti_kavach_env/
-face_recognition/dataset/
-ocr_detection/datasets/*
-!ocr_detection/datasets/dataset_splitter.py
-ocr_detection/number_plate_pic/number_plates_pics/
-ocr_detection/number_plate_pic/car images/
+# Keep nested repository metadata out of the parent repository.
+**/.git
 
-# Virtual environment
-drishti_kavach_env/
+# Local environments, dependency installs, and generated caches.
+**/.vscode/
+**/.venv/
+**/venv/
+**/env/
+**/*_env/
+**/node_modules/
+**/site-packages/
+**/Lib/site-packages/
+**/__pycache__/
+**/*.py[cod]
 
-# Python cache
-__pycache__/
-*.pyc
+# Build outputs and downloaded third-party dependencies.
+**/build/
+**/dist/
+**/out/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/vcpkg/
+**/vcpkg-install.log
+**/model_weights/
+**/runs/
+**/archive/
 
-# Large data and archive files
+# Large datasets, model weights, and generated media.
 *.zip
 *.npz
 *.pt
 *.onnx
+*.safetensors
+*.h5
 *.pkl
 *.mp4
+*.avi
+*.mov
 *.jpg
+*.jpeg
+*.dll
+*.pyd
+*.exe
+*.pdb
+*.obj
+*.lib
+*.log
+*.one
+*.onetoc2
 
-# Local datasets or run outputs
-ocr_detection/runs/
-face_recognition/dataset/
-video_input/
-weapon_detection/crime.v10i.yolov8/
-processed_video.mp4/
-15-43-30.mp4/
+# Local documents that may contain personal or confidential information.
+/Data Acquisition Intern.docx
+/Data Acquisition Intern.pdf
+/drishti_goals_working.docx
+/drishti_goals_working.pdf
+/drishti_docs/vestage_bond_agreement.*
